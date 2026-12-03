@@ -1,0 +1,3 @@
+[![make.fun competition](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
+[![make.fun rank](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/PandiChang/easiest-1203/rank.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b/PandiChang/easiest-1203/reward.svg)](https://make.fun/bounty/u-pad1221-the-easiest-bounty-in-the-world-e131fe1b)
